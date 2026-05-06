@@ -1,16 +1,43 @@
-## Hi there 👋
+## woah crackers
 
-<!--
-**woahhcrackers/woahhcrackers** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## about me
 
-Here are some ideas to get you started:
+developer that spends most of his time messing with stuff
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* I make games for various consoles
+* I decompile games
+* I port games to the web (https://wasm.rip)
+* I use Windows 11
+* I take pictures of planets
+
+---
+
+## stuff im interested in
+
+* Space!!!!
+  * Favorite planet: Saturn
+  * Favorite moon: Titan
+
+* Photography (especially space, still improving tho)
+* Reverse engineering stuff
+* Rhythm games
+
+---
+
+## my favorite stuff
+
+* Kerbal Space Program (I will forever mourn what KSP 2 could have been)
+* music
+* my friends and family
+
+---
+
+## what im doing rn
+
+* making games
+* on the internet
+* working on my school website
+
+---
+
+> *You gotta do what?*"
