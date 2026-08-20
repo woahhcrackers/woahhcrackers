@@ -29,6 +29,7 @@ developer that spends most of his time messing with stuff
 * Kerbal Space Program (I will forever mourn what KSP 2 could have been)
 * music
 * my friends and family
+* my fat cat
 
 ---
 
