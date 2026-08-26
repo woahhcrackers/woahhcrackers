@@ -7,7 +7,6 @@ developer that spends most of his time messing with stuff
 * I make games for various consoles
 * I decompile games
 * I port games to the web (https://wasm.rip)
-* I use Windows 11
 * I take pictures of planets
 
 ---
